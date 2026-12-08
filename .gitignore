@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Local dev storage & logs
+storage_dev/
+*.log
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Python (for future Milestone 2 backend)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# TypeScript build info
+*.tsbuildinfo

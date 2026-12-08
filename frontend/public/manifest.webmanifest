@@ -1,0 +1,10 @@
+{
+  "name": "KrishiMitra (ಕೃಷಿಮಿತ್ರ)",
+  "short_name": "KrishiMitra",
+  "description": "AI-powered agricultural assistance platform for farmers in Karnataka, India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F9F5",
+  "theme_color": "#165B33",
+  "lang": "kn-IN"
+}
